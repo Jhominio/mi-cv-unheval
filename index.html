@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerson Vargas — Systems Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <span class="nav-brand">GV<span class="dot">.</span></span>
+    <div class="nav-links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#educacion">Educación</a>
+        <a href="#certificaciones">Certs</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+    <a href="#sobre-mi" onclick="toggleMenu()">Sobre mí</a>
+    <a href="#habilidades" onclick="toggleMenu()">Habilidades</a>
+    <a href="#proyectos" onclick="toggleMenu()">Proyectos</a>
+    <a href="#educacion" onclick="toggleMenu()">Educación</a>
+    <a href="#certificaciones" onclick="toggleMenu()">Certificaciones</a>
+    <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="sobre-mi">
+    <div class="hero-bg">
+        <div class="hero-blob b1"></div>
+        <div class="hero-blob b2"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-text">
+            <div class="hero-badge">🚀 Disponible para proyectos</div>
+            <h1>Gerson Jhois<br><span class="accent-name">Lucas Vargas</span></h1>
+            <p class="hero-subtitle">Ingeniero de Sistemas · Arquitectura Cliente-Servidor · Microservicios con Docker</p>
+            <p class="hero-desc">Estudiante de Ingeniería de Sistemas en la <strong>UNHEVAL</strong>, Huánuco, Perú. Apasionado por el desarrollo backend, el despliegue de aplicaciones con Docker y el diseño de interfaces con Figma. 22 años construyendo el futuro digital.</p>
+            <div class="hero-btns">
+                <a href="#contacto" class="btn-primary">Contáctame</a>
+                <a href="#proyectos" class="btn-ghost">Ver proyectos</a>
+                <button class="btn-ghost" onclick="descargarCV()">⬇ Descargar CV</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Tecnologías</span></div>
+                <div class="stat"><span class="stat-num">3</span><span class="stat-label">Certificaciones</span></div>
+                <div class="stat"><span class="stat-num">UNHEVAL</span><span class="stat-label">Universidad</span></div>
+            </div>
+        </div>
+        <div class="hero-photo">
+            <div class="photo-selector">
+                <label class="photo-label">Vista de perfil</label>
+                <select id="fotoSelect" onchange="cambiarFoto(this.value)" class="photo-combo">
+                    <option value="none">— Ocultar foto —</option>
+                    <option value="block">📷 Ver mi foto</option>
+                </select>
+            </div>
+            <div class="photo-frame" id="photoFrame">
+                <img id="foto" src="mi-cara.jpg" alt="Gerson Vargas" class="perfil-img">
+                <div class="photo-ring r1"></div>
+                <div class="photo-ring r2"></div>
+            </div>
+            <div class="photo-placeholder" id="photoPlaceholder">
+                <div class="placeholder-icon">👤</div>
+                <p>Selecciona "Ver mi foto"<br>en el menú de arriba</p>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-hint">↓ Scroll</div>
+</section>
+
+<!-- HABILIDADES -->
+<section class="section" id="habilidades">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">// 01</span>
+            <h2>Stack Técnico</h2>
+            <p>Herramientas y tecnologías que manejo</p>
+        </div>
+
+        <div class="skills-tabs">
+            <button class="tab-btn active" onclick="showTab('tools')">🛠 Herramientas</button>
+            <button class="tab-btn" onclick="showTab('soft')">🧠 Habilidades Blandas</button>
+            <button class="tab-btn" onclick="showTab('lang')">🌐 Idiomas</button>
+        </div>
+
+        <div class="tab-content active" id="tab-tools">
+            <div class="skills-grid">
+                <div class="skill-card" data-level="85">
+                    <div class="skill-icon">🐳</div>
+                    <h3>Docker</h3>
+                    <p>Contenedores, microservicios, docker-compose</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+                    <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-card" data-level="80">
+                    <div class="skill-icon">📮</div>
+                    <h3>Postman</h3>
+                    <p>Pruebas de APIs REST, colecciones, variables</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+                    <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-card" data-level="75">
+                    <div class="skill-icon">📊</div>
+                    <h3>IBM SPSS</h3>
+                    <p>Análisis estadístico, regresión, tablas de frecuencia</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                    <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-card" data-level="78">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Figma</h3>
+                    <p>Diseño UI/UX, prototipado, componentes</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+                    <span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-card" data-level="70">
+                    <div class="skill-icon">🎬</div>
+                    <h3>CapCut</h3>
+                    <p>Edición de video, motion graphics básico</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+                    <span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-card" data-level="72">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML / CSS / JS</h3>
+                    <p>Desarrollo web frontend, responsive design</p>
+                    <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+                    <span class="skill-pct">72%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-soft">
+            <div class="soft-grid">
+                <div class="soft-card"><span>💬</span><h3>Comunicación efectiva</h3><p>Capacidad para transmitir ideas técnicas de forma clara a equipos multidisciplinarios.</p></div>
+                <div class="soft-card"><span>🤝</span><h3>Trabajo en equipo</h3><p>Experiencia colaborando en proyectos universitarios con metodologías ágiles.</p></div>
+                <div class="soft-card"><span>🧩</span><h3>Resolución de problemas</h3><p>Enfoque analítico y creativo para encontrar soluciones eficientes.</p></div>
+                <div class="soft-card"><span>⏱</span><h3>Gestión del tiempo</h3><p>Priorización de tareas para cumplir deadlines en entornos exigentes.</p></div>
+                <div class="soft-card"><span>📚</span><h3>Aprendizaje continuo</h3><p>Autodidacta con hábito de actualización constante en tecnologías emergentes.</p></div>
+                <div class="soft-card"><span>🎯</span><h3>Orientación a resultados</h3><p>Foco en entregar valor real a usuarios y stakeholders del proyecto.</p></div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-lang">
+            <div class="lang-list">
+                <div class="lang-card">
+                    <div class="lang-flag">🇵🇪</div>
+                    <div class="lang-info">
+                        <h3>Español</h3>
+                        <p>Lengua materna</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width:100%"></div></div>
+                    </div>
+                    <span class="lang-lvl">Nativo</span>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-flag">🇺🇸</div>
+                    <div class="lang-info">
+                        <h3>Inglés</h3>
+                        <p>Nivel básico — CID UNHEVAL (en progreso)</p>
+                        <div class="skill-bar"><div class="skill-fill" style="width:30%"></div></div>
+                    </div>
+                    <span class="lang-lvl">A2</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="section dark-section" id="proyectos">
+    <div class="container">
+        <div class="section-header light">
+            <span class="section-tag">// 02</span>
+            <h2>Proyectos</h2>
+            <p>Trabajos académicos y personales destacados</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card featured">
+                <div class="proj-badge">⭐ Destacado</div>
+                <div class="proj-icon">🐳</div>
+                <h3>Microservicio con Docker</h3>
+                <p>Despliegue de aplicación cliente-servidor usando Docker y docker-compose. Arquitectura modular con múltiples contenedores interconectados.</p>
+                <div class="proj-tags">
+                    <span>Docker</span><span>API REST</span><span>Postman</span>
+                </div>
+                <div class="proj-links">
+                    <button class="proj-btn" onclick="alert('¡Agrega tu link de GitHub aquí!')">🔗 Ver código</button>
+                    <button class="proj-btn ghost" onclick="alert('¡Agrega demo aquí!')">▶ Demo</button>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="proj-icon">📊</div>
+                <h3>Análisis Estadístico SPSS</h3>
+                <p>Estudio estadístico universitario usando IBM SPSS. Análisis de regresión, pruebas de hipótesis y visualización de datos.</p>
+                <div class="proj-tags">
+                    <span>IBM SPSS</span><span>Estadística</span><span>Investigación</span>
+                </div>
+                <div class="proj-links">
+                    <button class="proj-btn" onclick="alert('¡Agrega tu link de proyecto!')">📄 Ver reporte</button>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="proj-icon">🎨</div>
+                <h3>Prototipo UI/UX en Figma</h3>
+                <p>Diseño de interfaz de usuario para aplicación móvil. Wireframes, guía de estilos y prototipo interactivo navegable.</p>
+                <div class="proj-tags">
+                    <span>Figma</span><span>UI/UX</span><span>Prototipado</span>
+                </div>
+                <div class="proj-links">
+                    <button class="proj-btn" onclick="alert('¡Agrega tu link de Figma!')">🔗 Ver diseño</button>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="proj-icon">🌐</div>
+                <h3>CV Web Interactivo</h3>
+                <p>Este mismo portafolio — desarrollado con HTML, CSS y JavaScript vanilla. Diseño responsive y experiencia de usuario moderna.</p>
+                <div class="proj-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <div class="proj-links">
+                    <button class="proj-btn" onclick="alert('¡Estás viendo el proyecto!')">👁 Ver proyecto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCACIÓN & EXPERIENCIA -->
+<section class="section" id="educacion">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">// 03</span>
+            <h2>Educación</h2>
+            <p>Mi trayectoria académica</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                    <span class="tl-year">2022 — Actualidad</span>
+                    <h3>Ingeniería de Sistemas</h3>
+                    <h4>UNHEVAL — Universidad Nacional Hermilio Valdizán</h4>
+                    <p>Huánuco, Perú. Formación en desarrollo de software, redes, bases de datos, arquitectura de sistemas y metodologías ágiles.</p>
+                    <div class="tl-tags"><span>Sistemas</span><span>Redes</span><span>BDD</span></div>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                    <span class="tl-year">2024</span>
+                    <h3>Inglés Básico — Nivel 11</h3>
+                    <h4>CID UNHEVAL</h4>
+                    <p>Formación en idioma inglés con énfasis en vocabulario técnico de tecnología e informática.</p>
+                    <div class="tl-tags"><span>Inglés</span><span>A2</span></div>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="tl-dot"></div>
+                <div class="tl-card">
+                    <span class="tl-year">2023</span>
+                    <h3>Certificación Docker</h3>
+                    <h4>Formación Especializada</h4>
+                    <p>Contenedores, orquestación con docker-compose, arquitectura de microservicios.</p>
+                    <div class="tl-tags"><span>Docker</span><span>DevOps</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICACIONES -->
+<section class="section cert-section" id="certificaciones">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">// 04</span>
+            <h2>Certificaciones</h2>
+            <p>Haz clic en cualquier certificado para ampliar</p>
+        </div>
+        <div class="cert-gallery">
+            <div class="cert-card" onclick="openModal('cert-spss.jpg', 'IBM SPSS Statistics')">
+                <div class="cert-overlay">
+                    <span class="cert-zoom">🔍 Ampliar</span>
+                </div>
+                <img src="cert-spss.jpg" alt="Certificado IBM SPSS">
+                <div class="cert-info">
+                    <span class="cert-icon">📊</span>
+                    <div>
+                        <h4>IBM SPSS Statistics</h4>
+                        <p>Análisis de datos estadísticos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cert-card" onclick="openModal('cert-ingles.jpg', 'Inglés Básico Nivel 11')">
+                <div class="cert-overlay">
+                    <span class="cert-zoom">🔍 Ampliar</span>
+                </div>
+                <img src="cert-ingles.jpg" alt="Certificado Inglés">
+                <div class="cert-info">
+                    <span class="cert-icon">🌐</span>
+                    <div>
+                        <h4>Inglés Nivel 11</h4>
+                        <p>CID UNHEVAL</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cert-card" onclick="openModal('cert-docker.jpg', 'Docker & Microservicios')">
+                <div class="cert-overlay">
+                    <span class="cert-zoom">🔍 Ampliar</span>
+                </div>
+                <img src="cert-docker.jpg" alt="Certificado Docker">
+                <div class="cert-info">
+                    <span class="cert-icon">🐳</span>
+                    <div>
+                        <h4>Docker & Microservicios</h4>
+                        <p>Contenedores y despliegue</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GRÁFICAS / ABOUT -->
+<section class="section dark-section" id="graficas">
+    <div class="container">
+        <div class="section-header light">
+            <span class="section-tag">// 05</span>
+            <h2>En Números</h2>
+            <p>Un vistazo rápido a mi perfil</p>
+        </div>
+        <div class="charts-grid">
+            <!-- Donut chart SVG -->
+            <div class="chart-card">
+                <h3>Distribución de habilidades</h3>
+                <div class="donut-wrap">
+                    <svg viewBox="0 0 200 200" class="donut-svg">
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#1e293b" stroke-width="28"/>
+                        <!-- Docker 22% -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#002855" stroke-width="28"
+                            stroke-dasharray="97 342" stroke-dashoffset="0" class="donut-seg"/>
+                        <!-- Postman 20% -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#ffb81c" stroke-width="28"
+                            stroke-dasharray="88 342" stroke-dashoffset="-97" class="donut-seg"/>
+                        <!-- SPSS 18% -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#0ea5e9" stroke-width="28"
+                            stroke-dasharray="79 342" stroke-dashoffset="-185" class="donut-seg"/>
+                        <!-- Figma 20% -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#f43f5e" stroke-width="28"
+                            stroke-dasharray="88 342" stroke-dashoffset="-264" class="donut-seg"/>
+                        <!-- Resto -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#334155" stroke-width="28"
+                            stroke-dasharray="78 342" stroke-dashoffset="-352" class="donut-seg"/>
+                        <text x="100" y="105" text-anchor="middle" fill="white" font-size="13" font-weight="700">Stack</text>
+                    </svg>
+                    <div class="donut-legend">
+                        <span><i style="background:#002855"></i> Docker</span>
+                        <span><i style="background:#ffb81c"></i> Postman</span>
+                        <span><i style="background:#0ea5e9"></i> IBM SPSS</span>
+                        <span><i style="background:#f43f5e"></i> Figma</span>
+                        <span><i style="background:#334155"></i> Otros</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barras horizontales -->
+            <div class="chart-card">
+                <h3>Nivel de dominio</h3>
+                <div class="hbar-list">
+                    <div class="hbar-item">
+                        <span>Docker</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:85%; background:#002855"></div></div>
+                        <b>85%</b>
+                    </div>
+                    <div class="hbar-item">
+                        <span>Postman</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:80%; background:#ffb81c"></div></div>
+                        <b>80%</b>
+                    </div>
+                    <div class="hbar-item">
+                        <span>Figma</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:78%; background:#f43f5e"></div></div>
+                        <b>78%</b>
+                    </div>
+                    <div class="hbar-item">
+                        <span>IBM SPSS</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:75%; background:#0ea5e9"></div></div>
+                        <b>75%</b>
+                    </div>
+                    <div class="hbar-item">
+                        <span>HTML/CSS</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:72%; background:#a78bfa"></div></div>
+                        <b>72%</b>
+                    </div>
+                    <div class="hbar-item">
+                        <span>CapCut</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:70%; background:#34d399"></div></div>
+                        <b>70%</b>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contador animado -->
+            <div class="chart-card counters-card">
+                <h3>Logros destacados</h3>
+                <div class="counters-grid">
+                    <div class="counter-item">
+                        <span class="counter" data-target="3">0</span>
+                        <p>Certificaciones</p>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter" data-target="5">0</span>
+                        <p>Tecnologías</p>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter" data-target="4">0</span>
+                        <p>Proyectos</p>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter" data-target="22">0</span>
+                        <p>Años</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">// 06</span>
+            <h2>Contacto</h2>
+            <p>¿Tienes un proyecto en mente? Hablemos</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>¡Trabajemos juntos!</h3>
+                <p>Estoy disponible para proyectos freelance, prácticas profesionales y oportunidades de colaboración en el área de sistemas e infraestructura.</p>
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <span class="ci-icon">📍</span>
+                        <div><strong>Ubicación</strong><p>Huánuco, Perú</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="ci-icon">🎓</span>
+                        <div><strong>Universidad</strong><p>UNHEVAL</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="ci-icon">💼</span>
+                        <div><strong>Disponibilidad</strong><p>Inmediata para prácticas</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="ci-icon">📧</span>
+                        <div><strong>Email</strong><p>gerson@ejemplo.com</p></div>
+                    </div>
+                </div>
+                <div class="social-btns">
+                    <button class="social-btn" onclick="window.open('https://www.linkedin.com/in/jhominio-undefined-7a94b5407/', '_blank')">in LinkedIn</button>
+                    <button class="social-btn github" onclick="alert('¡Agrega tu link de GitHub!')">⌨ GitHub</button>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="enviarMensaje(event)">
+                <div class="form-group">
+                    <label>Tu nombre</label>
+                    <input type="text" id="nombre" placeholder="Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label>Tu email</label>
+                    <input type="email" id="email" placeholder="juan@ejemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Asunto</label>
+                    <select id="asunto">
+                        <option>Propuesta de proyecto</option>
+                        <option>Práctica profesional</option>
+                        <option>Colaboración académica</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Mensaje</label>
+                    <textarea id="mensaje" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary full">Enviar mensaje ✉</button>
+                <div id="form-msg" class="form-success" style="display:none">✅ ¡Mensaje registrado! Te contactaré pronto.</div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <span class="nav-brand">GV<span class="dot">.</span></span>
+        <p>© 2025 Gerson Jhois Lucas Vargas · Huánuco, Perú · UNHEVAL</p>
+        <p class="footer-sub">Ingeniería de Sistemas · Construyendo el futuro digital</p>
+    </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal" onclick="closeModal()">
+    <div class="modal-inner" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal()">✕</button>
+        <img id="modalImg" src="" alt="">
+        <p id="modalTitle" class="modal-title"></p>
+    </div>
+</div>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+    // Menú mobile
+    function toggleMenu() {
+        document.getElementById('navMobile').classList.toggle('open');
+    }
+
+    // Foto combobox
+    function cambiarFoto(val) {
+        const frame = document.getElementById('photoFrame');
+        const placeholder = document.getElementById('photoPlaceholder');
+        if (val === 'block') {
+            frame.style.display = 'block';
+            placeholder.style.display = 'none';
+        } else {
+            frame.style.display = 'none';
+            placeholder.style.display = 'flex';
+        }
+    }
+
+    // Tabs habilidades
+    function showTab(id) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + id).classList.add('active');
+        event.target.classList.add('active');
+    }
+
+    // Modal certificados
+    function openModal(src, title) {
+        document.getElementById('modal').style.display = 'flex';
+        document.getElementById('modalImg').src = src;
+        document.getElementById('modalTitle').textContent = title;
+        document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+        document.getElementById('modal').style.display = 'none';
+        document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
+
+    // Formulario
+    function enviarMensaje(e) {
+        e.preventDefault();
+        const msg = document.getElementById('form-msg');
+        msg.style.display = 'block';
+        setTimeout(() => { msg.style.display = 'none'; }, 4000);
+        e.target.reset();
+    }
+
+    // Descargar CV simulado
+    function descargarCV() {
+        alert('💡 Para habilitar esta función, agrega tu CV en PDF a la carpeta del proyecto y actualiza el enlace.');
+    }
+
+    // Scroll top button
+    window.addEventListener('scroll', () => {
+        const btn = document.getElementById('scrollTop');
+        btn.style.opacity = window.scrollY > 400 ? '1' : '0';
+        btn.style.pointerEvents = window.scrollY > 400 ? 'all' : 'none';
+    });
+
+    // Animación skill bars al hacer scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.querySelectorAll('.skill-fill, .hbar-fill').forEach(bar => {
+                    bar.style.transition = 'width 1.2s cubic-bezier(0.22,1,0.36,1)';
+                });
+            }
+        });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.skills-grid, .hbar-list').forEach(el => observer.observe(el));
+
+    // Counters animados
+    function animateCounters() {
+        document.querySelectorAll('.counter').forEach(counter => {
+            const target = parseInt(counter.dataset.target);
+            let current = 0;
+            const step = target / 40;
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) { counter.textContent = target; clearInterval(timer); }
+                else counter.textContent = Math.floor(current);
+            }, 40);
+        });
+    }
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { animateCounters(); counterObserver.disconnect(); } });
+    }, { threshold: 0.5 });
+    const countersEl = document.querySelector('.counters-card');
+    if (countersEl) counterObserver.observe(countersEl);
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const nav = document.querySelector('.navbar');
+        nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Smooth scroll para links internos
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            const target = document.querySelector(a.getAttribute('href'));
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+</script>
+</body>
+</html>
